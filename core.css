@@ -1,0 +1,95 @@
+/* Initialize font */
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("./assets/font/JetBrainsMono-VariableFont_wght.ttf");
+}
+
+p, span, pre, a, h1, h2, h3, h4, h5, h6 {
+    font-family: "JetBrains Mono", sans-serif;
+}
+
+/* CSS Reset */
+*, html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+/* core.css */
+body {
+    background-color: #101010;
+    background-image: radial-gradient(circle, #ffffff22 1px, transparent 1px);
+    background-size: 20px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+section {
+    aspect-ratio: 3/2;
+    max-width: 900px;
+    width: 100%;
+    margin: 1rem;
+    
+    background-color: #202020;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    position: relative;
+    overflow: hidden;
+}
+
+header {
+    width: 100%;
+    padding: .5rem;
+
+    display: flex;
+    gap: .5rem;
+
+    background-color: #303030;
+}
+
+header button {
+    height: 15px;
+    width: 15px;
+
+    background-color: gray;
+    border-radius: 100px;
+    border: none;
+}
+
+header button:nth-of-type(1) { background-color: #cd4a4a; }
+header button:nth-of-type(2) { background-color: #cdac4a; }
+header button:nth-of-type(3) { background-color: #55cd4a; }
+
+main {
+    height: 100%;
+    width: 100%;
+    padding: .5rem;
+
+    position: relative;
+}
+
+main div {
+    height: 100%;
+    width: 100%;
+    padding: .5rem;
+
+    background-color: #151515;
+    border-radius: 10px;
+
+    position: relative;
+}
+
+pre {
+    color: #eee;
+    font-size: 14px;
+}
